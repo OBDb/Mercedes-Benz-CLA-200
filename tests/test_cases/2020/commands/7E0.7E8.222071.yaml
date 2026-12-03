@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.222071
+test_cases:
+- expected_values:
+    CLA200_FUEL_RAIL_P: 2033.97144
+  response: 7E8056220710FE5
+- expected_values:
+    CLA200_FUEL_RAIL_P: 2041.46949
+  response: 7E8056220710FF4
+- expected_values:
+    CLA200_FUEL_RAIL_P: 2046.46819
+  response: 7E8056220710FFE
+- expected_values:
+    CLA200_FUEL_RAIL_P: 2047.9678
+  response: '7E8056220711001'
+- expected_values:
+    CLA200_FUEL_RAIL_P: 2059.46481
+  response: '7E8056220711018'
+- expected_values:
+    CLA200_FUEL_RAIL_P: 2090.95663
+  response: '7E8056220711057'
+- expected_values:
+    CLA200_FUEL_RAIL_P: 2161.93818
+  response: 7E80562207110E5

@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.222095
+test_cases:
+- expected_values:
+    CLA200_EOT: 89.1
+  response: 7E8046220956A
+- expected_values:
+    CLA200_EOT: 101.25
+  response: '7E80462209573'
+- expected_values:
+    CLA200_EOT: 102.6
+  response: '7E80462209574'
+- expected_values:
+    CLA200_EOT: 105.3
+  response: '7E80462209576'
+- expected_values:
+    CLA200_EOT: 106.65
+  response: '7E80462209577'
+- expected_values:
+    CLA200_EOT: 114.75
+  response: 7E8046220957D
+- expected_values:
+    CLA200_EOT: 116.1
+  response: 7E8046220957E

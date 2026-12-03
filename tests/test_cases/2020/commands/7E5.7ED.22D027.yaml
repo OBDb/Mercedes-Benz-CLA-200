@@ -1,0 +1,8 @@
+command_id: 7E5.7ED.22D027
+test_cases:
+- expected_values:
+    CLA200_KLEMME_87_STAT: 0
+  response: 7ED0462D02700
+- expected_values:
+    CLA200_KLEMME_87_STAT: 1
+  response: 7ED0462D02701
