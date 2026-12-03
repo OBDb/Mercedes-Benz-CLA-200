@@ -1,0 +1,14 @@
+command_id: 7E5.7ED.222006
+test_cases:
+- expected_values:
+    CLA200_KLEMME_87_FEEDBACK: 0.41015
+  response: 7ED056220060015
+- expected_values:
+    CLA200_KLEMME_87_FEEDBACK: 14.86309
+  response: 7ED0562200602F9
+- expected_values:
+    CLA200_KLEMME_87_FEEDBACK: 14.88262
+  response: 7ED0562200602FA
+- expected_values:
+    CLA200_KLEMME_87_FEEDBACK: 14.90215
+  response: 7ED0562200602FB
